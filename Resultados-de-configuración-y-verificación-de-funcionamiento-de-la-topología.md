@@ -82,6 +82,8 @@ Una vez que hayas verificado que el ACL está aplicado correctamente, intenta re
 
 ![image](https://github.com/AFelipeLT16/WikiLab2.3/assets/105022511/a42f6df3-4385-4339-b7cc-2b8b2cbc0f81)
 
+En la imagen anterior podemos ver que para determonadas vlans el SNMP esta perimtido o no y se demuestra por su funcionamiento 
+
 Si deseas verificar más detalles sobre el funcionamiento del ACL, puedes revisar los registros del ACL utilizando el comando `show access-lists` en el router o switch. Esto te permitirá ver si se ha denegado o permitido algún tráfico en el puerto 161.
 
 ![image](https://github.com/AFelipeLT16/WikiLab2.3/assets/105022511/59e1bfeb-4491-41be-ac78-067b7712db9b)
@@ -89,4 +91,24 @@ Si deseas verificar más detalles sobre el funcionamiento del ACL, puedes revisa
 Verifica las estadísticas del ACL: Puedes utilizar el comando `show access-lists SNMPACCESS` para ver las estadísticas del ACL y comprobar si se ha permitido o denegado tráfico en el puerto 161.
 
 ![image](https://github.com/AFelipeLT16/WikiLab2.3/assets/105022511/6e1ba461-9fef-4686-abe3-8dcebb941f8f)
+
+# Protocolos de enrutamiento
+para la verificacion utilizamos los comando `show ip ospf` o `show ip eigrp neighbors` para ver la información sobre los procesos de enrutamiento en el router. Esto te permitirá ver si el router ha establecido vecinos y si está intercambiando información de enrutamiento con otros routers.
+
+![image](https://github.com/AFelipeLT16/WikiLab2.3/assets/105022511/1d5a32ff-eb69-45cc-978e-666f4ed24a3d)
+![image](https://github.com/AFelipeLT16/WikiLab2.3/assets/105022511/eb88a6dd-2dc7-4880-884e-929bfd31b990)
+
+Utilizamos el comando `show ip route` para ver la tabla de enrutamiento del router. Esto te permitirá ver si el router ha aprendido rutas a través de OSPF o EIGRP, y si está utilizando estas rutas para reenviar el tráfico.
+
+![image](https://github.com/AFelipeLT16/WikiLab2.3/assets/105022511/1d2540e1-54f7-40af-9953-6ab6646efdc4)
+
+Utilizamos el comando `show ip interface brief` para ver el estado de las interfaces del router y verificar si las interfaces de OSPF o EIGRP están activas y funcionando correctamente.
+
+![image](https://github.com/AFelipeLT16/WikiLab2.3/assets/105022511/961b221a-95be-47e7-ac41-e545343bae79)
+
+Utilizamos el comando `show ip ospf neighbor` o `show ip eigrp neighbors` para ver el estado de los vecinos OSPF o EIGRP del router. Esto te permitirá ver si los vecinos están activos y si el router está intercambiando información de enrutamiento con ellos
+
+![image](https://github.com/AFelipeLT16/WikiLab2.3/assets/105022511/da9d3334-fadf-4ef6-b96b-9b7a868e6353)
+
+
 
