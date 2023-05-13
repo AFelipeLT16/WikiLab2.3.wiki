@@ -1,1 +1,61 @@
-hsdjsidjksojdisjdnsokdijshfunsidkidnfidfoksadasfd
+# *Funcionamiento del SLAAC-DHCPV6*
+A continuacion se demostrara porque el DHCPV6 configurado con autoconfiguracion sin estado esta funcionando
+
+Podemos comprobar que el Eui-64 esta funcionando porque debería poder verse una sección de la dirección IPv6 que comienza con "ff:fe", seguida de los últimos 24 bits de la dirección MAC de la interfaz. Por ejemplo, si la dirección MAC de la interfaz es 00:11:22:33:44:55, la sección de EUI-64 de la dirección IPv6 debería ser 02:11:22:ff:fe:33:44:55. eso lo podemos comprobar primero por observacion de la ip configurada
+
+![image](https://github.com/AFelipeLT16/WikiLab2.3/assets/105022511/61c20f07-7dda-41ed-ac30-01e91d83171e)
+
+podemos comprobar esto tambien sabiendo que la ip se esta configurando de manera autoamtica y no estatica
+
+![image](https://github.com/AFelipeLT16/WikiLab2.3/assets/105022511/db566e41-d4a4-44f9-9da4-b7da39395dfd)
+
+y por ultimo utilizando el comando `show ipv6 interface` en el router 
+
+![image](https://github.com/AFelipeLT16/WikiLab2.3/assets/105022511/d96d40c1-8cd6-41f2-a629-2d4fd699e3fb)
+
+En este ejemplo, la dirección IPv6 global configurada en la interfaz sigue el formato EUI-64, como se indica por el [EUI] al final de la línea.
+# Creacion de Vlan
+A continuacion podemos comprobar que hubo una correcta creacion y asignacion de vlan lo que hara que nuestra red tenga mejor seguridad, menor congestion y un mas facil manejo 
+
+![image](https://github.com/AFelipeLT16/WikiLab2.3/assets/105022511/6403dbda-702c-4c30-8c4c-b7764b646252)
+
+Puedes ver la imagen anterior con el comando `show vlan brief`
+
+# Encapsulamiento do1tq
+Podemos comprobar la correcta creacion de las subinterfaces con dos sencillos pasos primero con el comando `show ipv6 interface brief`
+
+![image](https://github.com/AFelipeLT16/WikiLab2.3/assets/105022511/40c9fd1f-b94d-4f50-95ec-af334454c022)
+
+y segundo verificando que dos pc de vlan distintas tengan asignacion diferente y respectiva a su vlan
+
+![image](https://github.com/AFelipeLT16/WikiLab2.3/assets/105022511/bff24be7-6d27-4ec9-ae87-82adc9432759)
+
+# DNS y HTTPS
+
+Primero podemos revisar que los computadores tengan asignados la direccion del servidor dns funcionando
+
+![image](https://github.com/AFelipeLT16/WikiLab2.3/assets/105022511/6ff55374-bccf-43c1-ac72-3cf33ec31f3b)
+
+Luego debemos verificar que el servidor DNS  Y EL WEB_SERVER estén correctamente configurado en la red. Para ello, revisamos la configuración de las interfaces de los servidores y nos asegúramos de que tenga una dirección IP válida y que esté configurada correctamente en la sección de Servicios en la pestaña Configuración de Dispositivos.
+
+![image](https://github.com/AFelipeLT16/WikiLab2.3/assets/105022511/76a127df-8eab-4b39-8eda-8f6ffb5a3811)
+![image](https://github.com/AFelipeLT16/WikiLab2.3/assets/105022511/198fd4c7-c092-486f-b122-e3ec234f4f2e)
+![image](https://github.com/AFelipeLT16/WikiLab2.3/assets/105022511/03975811-248d-4af6-90ed-7b24e131583f)
+![image](https://github.com/AFelipeLT16/WikiLab2.3/assets/105022511/e3c96951-57ca-406b-a359-e5fbb6fc2987)
+
+Verificamos que los pcs  tengan conectividad con el servidor DNS. Puedes realizar un ping desde el cliente al servidor DNS para comprobar la conectividad.
+
+![image](https://github.com/AFelipeLT16/WikiLab2.3/assets/105022511/4aab8c3d-6410-40ef-95da-1dd9fab39750)
+
+
+por ultimo Podemos  probar realizar una resolución de nombres desde el PC utilizando el servidor DNS. Para ello, abre la consola del cliente y utiliza el comando `nslookup` seguido del nombre de dominio que deseas resolver. Si el servidor DNS está funcionando correctamente, deberías recibir una respuesta con la dirección IP correspondiente al nombre de dominio.
+
+![image](https://github.com/AFelipeLT16/WikiLab2.3/assets/105022511/325ea5dd-5cbe-420e-9754-45237cc92b0d)
+
+
+Pero igualmente para demostrar que la pagina esta funcionando la ejecutaremos
+
+![image](https://github.com/AFelipeLT16/WikiLab2.3/assets/105022511/979b1a6c-8a04-4ab9-a2a7-60ee58b065ff)
+
+# ACL 80 443
+Para ver los resultados y verificacion de la configuracion del ACL primero que todo
