@@ -62,15 +62,31 @@ Para ver los resultados y verificacion de la configuracion del ACL primero que t
 
 ![image](https://github.com/AFelipeLT16/WikiLab2.3/assets/105022511/41c4ded6-a296-4f5b-b914-636f33bdcd14)
 
-Una vez que hayas verificado que el ACL está aplicado correctamente, intenta acceder a un sitio web que utilice el puerto 80 o 443 (por ejemplo, http://www.google.com/ o https://www.facebook.com/). Si el ACL está configurado para bloquear el tráfico en estos puertos, el acceso al sitio web debería ser denegado.
+Una vez que hayas verificado que el ACL está aplicado correctamente, intenta acceder a un sitio web que utilice el puerto 80 o 443 (por ejemplo, http://afb_alt_mav.net) o https://afb_alt_mav.net). Si el ACL está configurado para bloquear el tráfico en estos puertos, el acceso al sitio web debería ser denegado.
 
-Aqui Va imagen
+![image](https://github.com/AFelipeLT16/WikiLab2.3/assets/105022511/90e7d896-06fc-4405-afc6-202ca4f9d0d8)
 
-Si deseas verificar más detalles sobre el funcionamiento del ACL, puedes revisar los registros del ACL utilizando el comando "show access-lists" en el router o switch. Esto te permitirá ver si se ha denegado o permitido algún tráfico en los puertos 80 y 443.
+en la imagen anterior podemos notar como la pagina carga cuando se accede con el puerto 443 y no por el puerto 80
 
-Aqui va imagen
+Si deseas verificar más detalles sobre el funcionamiento del ACL, puedes revisar los registros del ACL utilizando el comando `show access-lists` en el router o switch. Esto te permitirá ver si se ha denegado o permitido algún tráfico en los puertos 80 y 443.
 
-Verifica las estadísticas de los ACL: Puedes utilizar el comando "show access-lists <nombre del ACL>" para ver las estadísticas del ACL y comprobar si se ha permitido o denegado tráfico en los puertos 80 y 443.
+![image](https://github.com/AFelipeLT16/WikiLab2.3/assets/105022511/fa2becaf-9f63-4ce6-a0f6-c4ab72d8c37e)
 
+Verifica las estadísticas de los ACL: Puedes utilizar el comando `show access-lists <Nombre del ACL>` para ver las estadísticas del ACL y comprobar si se ha permitido o denegado tráfico en los puertos 80 y 443.
 
-Aqui va imagen 
+![image](https://github.com/AFelipeLT16/WikiLab2.3/assets/105022511/d35d0835-a5fa-4c41-a7a6-c6ed9d928b41)
+
+# ACL 161
+
+Una vez que hayas verificado que el ACL está aplicado correctamente, intenta realizar una consulta SNMP utilizando alguna herramienta de gestión de redes, la que nos proporciona cisco es MIB Browser. Si el ACL está configurado para bloquear el tráfico en el puerto 161, la consulta SNMP debería ser denegada.
+
+![image](https://github.com/AFelipeLT16/WikiLab2.3/assets/105022511/a42f6df3-4385-4339-b7cc-2b8b2cbc0f81)
+
+Si deseas verificar más detalles sobre el funcionamiento del ACL, puedes revisar los registros del ACL utilizando el comando `show access-lists` en el router o switch. Esto te permitirá ver si se ha denegado o permitido algún tráfico en el puerto 161.
+
+![image](https://github.com/AFelipeLT16/WikiLab2.3/assets/105022511/59e1bfeb-4491-41be-ac78-067b7712db9b)
+
+Verifica las estadísticas del ACL: Puedes utilizar el comando `show access-lists SNMPACCESS` para ver las estadísticas del ACL y comprobar si se ha permitido o denegado tráfico en el puerto 161.
+
+![image](https://github.com/AFelipeLT16/WikiLab2.3/assets/105022511/6e1ba461-9fef-4686-abe3-8dcebb941f8f)
+
