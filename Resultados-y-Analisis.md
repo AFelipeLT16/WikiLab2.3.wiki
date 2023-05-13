@@ -1,6 +1,3 @@
-
-
-
 #Servicios de red 
 ## DHCPV6 SLAAC
 Como grupo decidimos utilizar SLAAC porque trae consigo algunas ventajas que nos ayudarian a entregar un mejor lab y con menor complejidad como lo es la simplificación de la configuración SLAAC no requiere un servidor DHCPv6, lo que reduce la complejidad de la configuración de red y elimina la necesidad de un servidor centralizado para asignar direcciones IP tambien su Configuración automática de la red y las direcciones IPv6 se pueden asignar automáticamente a través de SLAAC utilizando la información de red disponible en la red local, lo que facilita la configuración de dispositivos de red y de los clientes. Su escalabilidad tambien es muy util debido a que SLAAC permite una asignación de direcciones IP escalable y automática para redes grandes, lo que ahorra tiempo y reduce la probabilidad de errores humanos al configurar cada dispositivo manualmente.
