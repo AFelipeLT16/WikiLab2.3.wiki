@@ -58,4 +58,19 @@ Pero igualmente para demostrar que la pagina esta funcionando la ejecutaremos
 ![image](https://github.com/AFelipeLT16/WikiLab2.3/assets/105022511/979b1a6c-8a04-4ab9-a2a7-60ee58b065ff)
 
 # ACL 80 443
-Para ver los resultados y verificacion de la configuracion del ACL primero que todo
+Para ver los resultados y verificacion de la configuracion del ACL primero que todo debemos asegurarnod de que el ACL está aplicado correctamente al puerto o interfaz correspondiente en el router o switch de la red. Para ello, utilizamos el comando `show running-config` para verificar la configuración del dispositivo y comprobar que el ACL está correctamente configurado y aplicado al puerto correspondiente.
+
+![image](https://github.com/AFelipeLT16/WikiLab2.3/assets/105022511/41c4ded6-a296-4f5b-b914-636f33bdcd14)
+
+Una vez que hayas verificado que el ACL está aplicado correctamente, intenta acceder a un sitio web que utilice el puerto 80 o 443 (por ejemplo, http://www.google.com/ o https://www.facebook.com/). Si el ACL está configurado para bloquear el tráfico en estos puertos, el acceso al sitio web debería ser denegado.
+
+Aqui Va imagen
+
+Si deseas verificar más detalles sobre el funcionamiento del ACL, puedes revisar los registros del ACL utilizando el comando "show access-lists" en el router o switch. Esto te permitirá ver si se ha denegado o permitido algún tráfico en los puertos 80 y 443.
+
+Aqui va imagen
+
+Verifica las estadísticas de los ACL: Puedes utilizar el comando "show access-lists <nombre del ACL>" para ver las estadísticas del ACL y comprobar si se ha permitido o denegado tráfico en los puertos 80 y 443.
+
+
+Aqui va imagen 
